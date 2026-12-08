@@ -1,0 +1,432 @@
+
+/* GENERAL WEBSITE SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f6f0;
+    color: #26352d;
+    line-height: 1.6;
+}
+
+/* NAVIGATION MENU */
+
+header {
+    background: #183b2b;
+    padding: 18px 7%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: #d8b46a;
+    font-size: 25px;
+    letter-spacing: 1px;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #d8b46a;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 580px;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+
+    background:
+    linear-gradient(
+        rgba(15, 35, 25, 0.65),
+        rgba(15, 35, 25, 0.65)
+    ),
+    url("https://images.unsplash.com/photo-1445019980597-93fa8acb246c");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 650px;
+    color: white;
+}
+
+.welcome {
+    color: #e5c47d;
+    letter-spacing: 4px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+/* BUTTONS */
+
+.btn {
+    display: inline-block;
+    background: #c7a35b;
+    color: #183b2b;
+    padding: 14px 28px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+/* ABOUT SECTION */
+
+.about {
+    text-align: center;
+    padding: 85px 10%;
+}
+
+.about h2,
+.rooms h2,
+.contact h2 {
+    font-size: 32px;
+    color: #183b2b;
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 700px;
+    margin: auto;
+    color: #666;
+    font-size: 16px;
+}
+
+/* ROOMS SECTION */
+
+.rooms {
+    padding: 75px 8%;
+    text-align: center;
+    background: #eeeae0;
+}
+
+.room-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+
+.room-card {
+    background: white;
+    width: 320px;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: left;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.room-card:hover {
+    transform: translateY(-7px);
+}
+
+.room-image {
+    height: 220px;
+    background-size: cover;
+    background-position: center;
+}
+
+.room-one {
+    background-image:
+    url("https://images.unsplash.com/photo-1611892440504-42a792e24d32");
+}
+
+.room-two {
+    background-image:
+    url("https://images.unsplash.com/photo-1611892440504-42a792e24d32");
+}
+
+.room-card h3 {
+    padding: 18px 20px 5px;
+    color: #183b2b;
+    font-size: 21px;
+}
+
+.room-card p {
+    padding: 5px 20px;
+    color: #777;
+}
+
+.room-card span {
+    display: block;
+    padding: 15px 20px 22px;
+    color: #b18a43;
+    font-weight: bold;
+}
+
+/* CONTACT SECTION */
+
+.contact {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.contact p {
+    margin-bottom: 25px;
+    color: #666;
+}
+
+/* FOOTER */
+
+footer {
+    background: #183b2b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+}
+
+/* MOBILE PHONE DESIGN */
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 18px 5%;
+    }
+
+    .navbar {
+        justify-content: center;
+    }
+
+    .navbar ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        min-height: 500px;
+        padding: 45px 7%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
+    .about h2,
+    .rooms h2,
+    .contact h2 {
+        font-size: 27px;
+    }
+
+    .room-card {
+        width: 100%;
+    }
+}
+
+/* BOOKING FORM */
+
+.contact form {
+    max-width: 500px;
+    margin: 35px auto 0;
+    text-align: left;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+}
+
+.contact label {
+    display: block;
+    margin: 18px 0 7px;
+    font-weight: bold;
+    color: #183b2b;
+}
+
+.contact input,
+.contact select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+    background: #fafafa;
+}
+
+.contact input:focus,
+.contact select:focus {
+    outline: 2px solid #c7a35b;
+}
+
+.contact button {
+    width: 100%;
+    border: none;
+    margin-top: 25px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* PHOTO GALLERY */
+
+.gallery {
+    padding: 80px 7%;
+    text-align: center;
+    background: #f8f6f0;
+}
+
+.gallery h2 {
+    font-size: 32px;
+    color: #183b2b;
+    margin-bottom: 10px;
+}
+
+.gallery-intro {
+    color: #777;
+    margin-bottom: 35px;
+}
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.gallery-item {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.gallery-item:hover {
+    transform: translateY(-6px);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    display: block;
+}
+
+.gallery-item h3 {
+    padding: 18px;
+    color: #183b2b;
+}
+
+/* MOBILE GALLERY */
+
+@media (max-width: 700px) {
+
+    .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-item img {
+        height: 250px;
+    }
+
+}
+
+/* PHOTO GALLERY */
+
+.gallery {
+    padding: 80px 7%;
+    text-align: center;
+    background: #f8f6f0;
+}
+
+.gallery h2 {
+    font-size: 32px;
+    color: #183b2b;
+    margin-bottom: 10px;
+}
+
+.gallery-intro {
+    color: #777;
+    margin-bottom: 35px;
+}
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.gallery-item {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.gallery-item:hover {
+    transform: translateY(-6px);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    display: block;
+}
+
+.gallery-item h3 {
+    padding: 18px;
+    color: #183b2b;
+}
+
+/* MOBILE GALLERY */
+
+@media (max-width: 700px) {
+
+    .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-item img {
+        height: 250px;
+    }
+
+}
